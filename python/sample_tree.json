@@ -1,0 +1,19 @@
+{
+  "name": "Root Decision",
+  "children": [
+    {
+      "name": "Identity & Bureau",
+      "children": [
+        { "name": "Thin File Check" },
+        { "name": "Tradeline Recency" }
+      ]
+    },
+    {
+      "name": "Capacity & Stability",
+      "children": [
+        { "name": "Income Verification" },
+        { "name": "DTI Threshold" }
+      ]
+    }
+  ]
+}
